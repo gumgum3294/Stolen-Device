@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#990000">
+
+<title>STOLEN IPHONE WARNING</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: #990000;
+    animation: warning 2s ease-in-out infinite;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    border: 4px solid white;
+    padding: 35px 20px;
+    border-radius: 18px;
+    background: rgba(0,0,0,0.25);
+}
+
+.icon {
+    font-size: 75px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(38px, 9vw, 75px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    font-size: clamp(20px, 5vw, 30px);
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.status {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 2px solid white;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+@keyframes warning {
+    0%, 100% {
+        background-color: #990000;
+    }
+    50% {
+        background-color: #450000;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="icon">🚨</div>
+
+    <h1>THIS IPHONE IS STOLEN</h1>
+
+    <div class="subtitle">
+        PLEASE RETURN THIS DEVICE!
+    </div>
+
+    <div class="status">
+        ⚠ STOLEN DEVICE WARNING
+    </div>
+
+    <div class="footer">
+        This device has been reported stolen.
+    </div>
+
+</div>
+</body>
+</html>
